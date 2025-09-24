@@ -1,0 +1,8 @@
+name: expenses-env
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+    - Flask
+    - pandas
+    - numpy
